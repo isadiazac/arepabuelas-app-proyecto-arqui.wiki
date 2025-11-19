@@ -35,8 +35,4 @@ Son “puntos de revisión”.
 
 SonarQube **detectó la cobertura de Jest**, con *coverage reports*.
 
-[Captura de pantalla 2025-11-17 170618.png](https://github.com/isadiazac/arepabuelas-app-proyecto-arqui/blob/main/images/Captura%20de%20pantalla%202025-11-17%20170618.png)
-
-[Captura de pantalla 2025-11-17 170643.png](https://github.com/isadiazac/arepabuelas-app-proyecto-arqui/blob/main/images/Captura%20de%20pantalla%202025-11-17%20170643.png)
-
-[Captura de pantalla 2025-11-17 171304.png](https://github.com/isadiazac/arepabuelas-app-proyecto-arqui/blob/main/images/Captura%20de%20pantalla%202025-11-17%20171304.png)
+Para ver las imágenes, ver anexos en la carpeta "imagenes SonarQube"
