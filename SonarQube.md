@@ -35,7 +35,6 @@ Son “puntos de revisión”.
 
 SonarQube **detectó la cobertura de Jest**, con *coverage reports*.
 
-![Dashboard](images/sonarqube1.jpg)
-![Dashboard](images/sonarqube2.jpg)
-![Dashboard](images/sonarqube3.jpg)
-![Dashboard](images/sonarqube4.jpg)
+![Dashboard](images/Captura de pantalla 2025-11-17 170618.png)
+![Dashboard](images/Captura de pantalla 2025-11-17 170643.png)
+![Dashboard](images/Captura de pantalla 2025-11-17 171304.png)
