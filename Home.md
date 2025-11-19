@@ -1,4 +1,4 @@
-#Arepabuelas
+# Arepabuelas
 ---
 ## ¿Qué es?
 Arepabuelas es la adaptación de un proyecto de ciberseguridad para el presente proyecto. Este software se ve como una oportunidad de digitalizar o meter un poco más en el mercado actual y digital, a los negocios informales o más antigüos de Colombia que se especializan en comida típica y autónoma de la región. Llevando la página un poco por nuestra idea inicial, se considera que teniendo en cuenta que muchos de los dueños de estos negocios no están familiarizados con la tecnología, lo vemos como una oportunidad de implementar esa alfabetización y ayuda a estas personas, justo como buscábamos inicialmente, solo que ya no enfocado a los adultos mayores.
