@@ -1,8 +1,3 @@
-¡Perfecto Isa! Ya tienes **tu primer análisis completo en SonarQube** ✔️
-Ahora te explico **cómo interpretar ese tablero** y **qué debes hacer para dejarlo “perfecto” para tu entrega del proyecto**.
-
----
-
 # **¿Qué significa el dashboard de SonarQube?**
 
 Este fue el resultado:
@@ -40,7 +35,7 @@ Son “puntos de revisión”.
 
 SonarQube **detectó la cobertura de Jest**, con *coverage reports*.
 
-![Dashboard](https://raw.githubusercontent.com/.../yourimage.png)
-![Dashboard](https://raw.githubusercontent.com/.../yourimage.png)
-![Dashboard](https://raw.githubusercontent.com/.../yourimage.png)
-![Dashboard](https://raw.githubusercontent.com/.../yourimage.png)
+![Dashboard](images/sonarqube1.jpg)
+![Dashboard](images/sonarqube2.jpg)
+![Dashboard](images/sonarqube3.jpg)
+![Dashboard](images/sonarqube4.jpg)
